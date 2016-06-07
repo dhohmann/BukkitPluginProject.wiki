@@ -1,5 +1,12 @@
-**Notes**
+**Default Plugin Project**
 
-After downloading the repository you can find a project named BukkitDefaultProject (in Eclipse) or BukkitLib_1.9.2 (in Explorer). This project contains the server JAR, the JavaDoc location for Eclipse and a default plugin project. Please do not change it. If you want to create a new plugin, you can copy the default project.
+After downloading the repository you can find a project named *BukkitDefaultProject* (in Eclipse) or *BukkitLib_1.9.2* (in Explorer). This project contains the server JAR, the JavaDoc location for Eclipse and a default plugin project. Please do not change it. If you want to create a new plugin, you can copy the default project.
 
-For every separate plugin you should create a new branch in GitHub using the master branch as the parent branch.
+**Classpath Eclipse**
+
+When you are about to push your changes, please make sure that all libraries you are using are accessible for everyone. If not, please do not push the file(s) *.classpath*.
+> If you are not using the default project, please push your *.classpath*-file once (right after project creation)
+
+**New Branch for every Plugin**
+
+For every separate plugin you should create a new branch in GitHub using the master branch as the parent branch. Please use a meaningful name.

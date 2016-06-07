@@ -12,4 +12,4 @@ The repository contains following plugins:
 | Recipe Plugin | Enabling customized recipes, see Plugin wiki page for detailed information |
 | Fist of God (*planned*) | Enabling a recipe for a pickaxe mining everything with one click |
 
-If you want to add some plugins, please review following notes: [Developer Notes](https://github.com/dhohmann/BukkitPluginProject/wiki/Hints)
+If you want to add some plugins, please review following notes: [Developer Notes](https://github.com/dhohmann/BukkitPluginProject/wiki/Hints-for-Developer)
