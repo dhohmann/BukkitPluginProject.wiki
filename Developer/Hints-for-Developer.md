@@ -7,6 +7,6 @@ After downloading the repository you can find a project named *BukkitDefaultProj
 When you are about to push your changes, please make sure that all libraries you are using are accessible for everyone. If not, please do not push the file(s) *.classpath*.
 > If you are not using the default project, please push your *.classpath*-file once (right after project creation)
 
-**New Branch for every Plugin**
+**New Branch for Plugin**
 
 For every separate plugin you should create a new branch in GitHub using the master branch as the parent branch. Please use a meaningful name.
