@@ -1,1 +1,1 @@
-#On this sites you can read everything about the plugins in this project.
+In this wiki you can read about all features created by our plugins.
