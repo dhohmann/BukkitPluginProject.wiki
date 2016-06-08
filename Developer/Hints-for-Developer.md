@@ -18,7 +18,10 @@ For every separate plugin you should create a new branch in GitHub using the mas
 
 
 **Steps for Development**
+
 The content of this paragraph references to Eclipse. If you are not using this IDE, it will not work this way.
 
 If you create a plugin project using the default project, please follow the following steps.
-1. Copy the 
+
+1. Copy the default plugin project into your workspace.
+2. Test
