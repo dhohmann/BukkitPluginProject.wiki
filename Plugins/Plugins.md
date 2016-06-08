@@ -9,4 +9,4 @@ The repository contains following plugins:
 | Fist of God | *planned* | Enabling a recipe for a pickaxe mining everything with one click |
 | Security Plugin | *planned* | Preventing unauthorized persons from entering the world |
 
-The status 'testing' marks a plugin that is implemented and is tested right now for bukkit servers with version 1.9.2. If they work without bugs, they will get the status 'working'. Plugins with this status will work for sure. If you see a bug, please send an issue. The status 'planned' is for plugins that are in implementation or just an idea.
+The status `testing` marks a plugin that is implemented and is tested right now for bukkit servers with version 1.9.2. If they work without bugs, they will get the status `working`. Plugins with this status will work for sure. If you see a bug, please send an issue. The status `planned` is for plugins that are in implementation or just an idea.
