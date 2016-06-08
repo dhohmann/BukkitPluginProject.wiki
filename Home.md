@@ -6,4 +6,4 @@ Each project stands for a different plugin.
 
 Click [here](https://github.com/dhohmann/BukkitPluginProject/wiki/Plugins) to see all the different plugins.
 
-If you want to add some plugins, please review following notes: [Developer Notes](https://github.com/dhohmann/BukkitPluginProject/wiki/Hints-for-Developer)
+If you want to create some plugins in this project, please review following notes: [Developer Notes](https://github.com/dhohmann/BukkitPluginProject/wiki/Hints-for-Developer)
