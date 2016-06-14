@@ -4,7 +4,7 @@ The repository contains following plugins:
 
 | PluginName | Status | Description |
 | :---: | :---: | --- |
-| Information Plugin | *planned* | Showing various information on a scoreboard, can display world time and real time |
+| Information Plugin | *testing* | Showing various information on a scoreboard, can display world time and real time |
 | Recipe Plugin | *planned* | Enabling customized recipes, see Plugin wiki page for detailed information |
 | Fist of God | *planned* | Enabling a recipe for a pickaxe mining everything with one click |
 | Security Plugin | *planned* | Preventing unauthorized persons from entering the world |
