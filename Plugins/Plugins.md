@@ -1,5 +1,6 @@
 [**HOME**](https://github.com/dhohmann/BukkitPluginProject/wiki) > Plugins
 
+## List
 The repository contains following plugins:
 
 | PluginName | Status | Description |
@@ -13,7 +14,7 @@ The repository contains following plugins:
 | Fist of God / God Items | *planned* | Enabling a recipe for an unbreaking pickaxe mining everything with one click |
 | Security Plugin | *planned* | Preventing unauthorized persons from entering the world |
 
-# Explaination
+## Explaination
 The status `testing` marks an implemented plugin that is tested right now for bukkit servers with version 1.9.2 or higher.
 If they work without bugs, they will get the status `stable`. Plugins with this status will work for sure.
 The status `planned` is for plugins that are in implementation right now or just an idea.
