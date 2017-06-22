@@ -11,4 +11,4 @@ Click [here](https://github.com/dhohmann/BukkitPluginProject/wiki/Plugins) to re
 
 
 ## Developer
-If you want to create some plugins using this repository, please review following notes: [Developer Notes]https://github.com/dhohmann/BukkitPluginProject/wiki/Hints-for-Developer). Feel free to use our code for your own purposes. If you find any issues, please report them.
+If you want to create some plugins using this repository, please review following notes: [Developer Notes](https://github.com/dhohmann/BukkitPluginProject/wiki/Hints-for-Developer). Feel free to use our code for your own purposes. If you find any issues, please report them.
