@@ -4,7 +4,7 @@ The repository contains following plugins:
 
 | PluginName | Status | Description |
 | :---: | :---: | --- |
-| [Information Plugin] (https://github.com/dhohmann/BukkitPluginProject/wiki/InformationPlugin) | *stable* | Showing various information on a scoreboard, can display world time and real time |
+| [Information Plugin] (InformationPlugin.md) | *stable* | Showing various information on a scoreboard, can display world time and real time |
 | [Recipe Plugin] (https://github.com/dhohmann/BukkitPluginProject/wiki/InformationPlugin) | *stable* | Enabling customized recipes, see plugin wiki page for detailed information |
 | [Message Plugin] (https://github.com/dhohmann/BukkitPluginProject/wiki/InformationPlugin) | *stable* | Custom prefixes and formatting for text messages |
 | Vault Plugin | *planned* | Enabling extra inventory for all players |
