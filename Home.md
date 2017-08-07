@@ -8,3 +8,7 @@ You can use all projects for your Bukkit servers with version 1.9.2 and higher. 
 
 We recommend to use only the projects inside the master branch. These are tested and should work without problems.
 
+# Plugins
+
+* [CraftPlugin](../CraftPlugin)
+* [InformationPlugin](../InformationPlugin)
