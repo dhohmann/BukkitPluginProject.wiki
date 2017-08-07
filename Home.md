@@ -10,5 +10,6 @@ We recommend to use only the projects inside the master branch. These are tested
 
 # Plugins
 
+* [CorePlugin](CorePlugin)
 * [CraftPlugin](CraftPlugin)
 * [InformationPlugin](InformationPlugin)
