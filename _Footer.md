@@ -1,12 +1,11 @@
 <div style="float:left;">
-	<p align="left" style="float:left;">
+	<div style="float:left; width:33%;">
 		<a href="https://github.com/dhohmann/BukkitPluginProject/wiki/Home">Home</a>
-	</p>
-	<p align="center" style="float:left;">
+	</div>
+	<div style="float:left; width:34%;">
 		<a href="https://github.com/dhohmann/BukkitPluginProject/wiki/Overview-Plugins">Plugins</a>
-	</p>
-
-	<p align="right" style="float:left;">
-		<a href="https://github.com/dhohmann/BukkitPluginProject/wiki/Overview-API">Plugins</a>
-	</p>
+	</div>
+	<div align="right" style="float:left; width:33%;">
+		<a href="https://github.com/dhohmann/BukkitPluginProject/wiki/Overview-API">API</a>
+	</div>
 </div>
