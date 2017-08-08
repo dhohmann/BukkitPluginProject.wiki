@@ -1,8 +1,10 @@
-class: top, left
+<p align="center>
 [Home](Home)
-
-class: top, center
+</p>
+<p align="center>
 [Plugins](Overview-Plugin)
+</p>
 
-class: top, right
+<p align="right">
 [API](Overview-API)
+</p>
