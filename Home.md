@@ -13,3 +13,6 @@ We recommend to use only the projects inside the master branch. These are tested
 * [CorePlugin](CorePlugin)
 * [CraftPlugin](CraftPlugin)
 * [InformationPlugin](InformationPlugin)
+
+# API
+You can found the API of all containing projects [here](Overview-API).

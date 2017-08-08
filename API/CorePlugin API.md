@@ -1,3 +1,3 @@
-#Public Methods
+# Public Methods
 
-#Inherited Methods
+# Inherited Methods
