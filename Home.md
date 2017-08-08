@@ -15,4 +15,4 @@ We recommend to use only the projects inside the master branch. These are tested
 * [InformationPlugin](InformationPlugin)
 
 # API
-You can found the API of all containing projects [here](Overview-API).
+You can found the API of all containing projects [here](https://dhohmann.github.io/BukkitPluginProjectAPI).
