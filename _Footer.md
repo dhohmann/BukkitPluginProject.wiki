@@ -1,4 +1,4 @@
-<p align="center>
+<p align="left>
 [Home](Home)
 </p>
 <p align="center>
