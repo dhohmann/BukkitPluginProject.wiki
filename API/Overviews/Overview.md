@@ -1,4 +1,4 @@
-#Packages
+# Packages
 * [de.dhohmann.bukkit.core](Core-Overview-API)
 * [de.dhohmann.bukkit.inventory](Inventory-Overview-API)
 * [de.dhohmann.bukkit.plugin](Plugin-Overview-API)
@@ -7,16 +7,16 @@
 * [de.dhohmann.bukkit.craft.recipes](Recipes-Overview-API)
 * [de.dhohmann.bukkit.info](Info-Overview-API)
 
-#Classes
+# Classes
 
-##CorePlugin
+## CorePlugin
 * [CorePlugin](CorePlugin-API)
 * [DJavaPlugin](NotFound)
 * [DShapedRecipe](NotFound)
 * [JoinMessenger](NotFound)
 * [StringFormatter](NotFound)
 
-##CraftPlugin
+## CraftPlugin
 * [CommandAutocomplete](NotFound)
 * [CraftPlugin](NotFound)
 * [CraftRecipe](NotFound)
@@ -25,9 +25,9 @@
 * [RecipeInventory](NotFound)
 * [Saddle](NotFound)
 
-##InformationPlugin
+## InformationPlugin
 * [InformationPlugin](NotFound)
 
-#Interfaces
-##CorePlugin
+# Interfaces
+## CorePlugin
 * [Toggleable](Toggleable-API)
