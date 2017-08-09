@@ -27,11 +27,14 @@ All files inside the languages folder will be used for defining the metadata of 
 
 | Property | Description |
 | --- | --- |
+| commands | Command related messages |
 | commands.noserver | Message saying that the server is not allowed to issue the command. |
 | commands.wrongargnumber | Message saying that more arguments are required. |
 | commands.statechange.success | Message saying that the recipe change was successful. |
 | commands.statechange.failure | Message saying that the recipe change failed. |
 | commands.listrecipes.intro | This defines the header used for the list of all available recipes. |
+| --- | --- |
+| recipes | Recipe related messages |
 | recipes.saddle.name | This defines the name of the saddle recipe. |
 | recipes.saddle.description | This defines the description of the saddle recipe. |
 | recipes.netherstar.name | see recipes.saddle.name |
