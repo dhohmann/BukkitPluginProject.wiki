@@ -1,4 +1,4 @@
 # Plugins
 * [CorePlugin](CorePlugin)
-* [CraftPlugin] (CraftPlugin)
-* [InformationPlugin] (InformationPlugin)
+* [CraftPlugin](CraftPlugin)
+* [InformationPlugin](InformationPlugin)
