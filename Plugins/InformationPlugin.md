@@ -29,7 +29,7 @@ This is the configuration file used for building the content of the scoreboard.
 | title | This defines the title of the scoreboard. |
 | lines | Here you can define the content of the scoreboard. Please always use a list. |
 
-Various placeholders are supported for the scoreboard lines. You can find a description [here](https://dhohmann.github.io/BukkitPluginProjectAPI/de/dhohmann/bukkit/util/StringFormatter.html).
+Various placeholders are supported for the scoreboard lines. You can find all placeholders [here](https://dhohmann.github.io/BukkitPluginProjectAPI/de/dhohmann/bukkit/util/StringFormatter.html). Most placeholders will be replaced related to the player using the scoreboard. Some placeholders will remain untouched.
 
 ## languages/*.yml
 All files in the language folder will contain labels for a certain language. The plugin will automatically choose the language of the server. If the language is not supported, feel free to write your own language file.
