@@ -18,7 +18,7 @@ This configuration file enables or disables the recipes per default.
 
 | Property | Description |
 | --- | --- |
-| recipe | This property enables or disables a recipe. Set it to `true` to enable, to `false` to disable|
+| recipes | This property enables or disables a recipe. Set it to `true` to enable, to `false` to disable|
 | recipes.nametag | Enables the nametag recipe. |
 | recipes.netherstar | Enables  the netherstar recipe. |
 | recipes.saddle | Enables the saddle recipe. |
