@@ -5,6 +5,9 @@ For a greater project it is really important to provide a clear structure and  e
 * [Branching](#branching)
 * [Creating a new plugin](#creating-a-new-plugin)
 * [Extending an existing plugin](#extending-an-existing-plugin)
+* [Versioning](#versioning)
+* [Re-use of features](#re-use-of-features)
+* [Dokumentation](#documentation)
 
 ## Branching
 The *master branch* is holding working and tested source code of every released plugin.
