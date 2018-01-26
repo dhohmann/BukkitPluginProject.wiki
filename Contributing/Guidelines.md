@@ -51,12 +51,12 @@ It is good practice to re-use existing structures and code. To share basic featu
 [[ Go to top ](#guidelines)]
 
 ## Documentation
-Documentation and configuration options should alway be published with every release. Therefore each plugin project should contain a readme that describes the basic features. For detailed information the website of this repository should be used.
+Documentation and configuration options should always be published and updated with every release. Therefore each plugin project should contain a readme file inside the root folder that describes the basic features. Additionally, each plugin should provide detailed information on the website containing a version history, configuration options, command descriptions and developer hints.
 
-> **Hint**: The website information should also include planned features.
+More detailed information are provided [here](Documentation).
 
-The website should also provide a overview over all public and protected methods of the classes and interfaces. This will help developers to understand and reuse the code.
+> **Hint**: The website information can also include planned features.
 
-> **Hint**: The API should be created via JavaDoc and published insided the *docs/api* folder.
+
 
 [[ Go to top ](#guidelines)]
